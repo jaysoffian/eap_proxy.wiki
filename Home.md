@@ -2,5 +2,8 @@ This wiki page is an addendum to the [README](https://github.com/jaysoffian/eap_
 
 ## EdgeRouter IPv6 Configuration
 
-See https://github.com/jaysoffian/eap_proxy/pull/36 for adding IPv6 configuration to an EdgeRouter.
+See https://github.com/jaysoffian/eap_proxy/pull/36
 
+## OpenWRT Support
+
+See https://github.com/jaysoffian/eap_proxy/pull/31
